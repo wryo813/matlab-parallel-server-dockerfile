@@ -143,6 +143,7 @@ If your batch licensing token expires in less than 30 days, **matlab-batch** pri
  ```bash
  matlab-batch "startup_batch; custom_code"
  ```
+ - In R2023a and earlier, **matlab-batch** does not support figure windows. Additionally, graphical interfaces that use Java Abstract Window Toolkit (AWT) or Swing, for example `java.awt.Frame` and `javax.swing.JLabel`, are also not supported.
 
 ## Feedback and Support
 To inquire about eligibility requirements for the MATLAB batch licensing pilot, fill out this form on the MathWorks website: [Batch Licensing Pilot Eligibility](https://www.mathworks.com/support/batch-tokens.html).
@@ -150,6 +151,9 @@ To inquire about eligibility requirements for the MATLAB batch licensing pilot, 
 For support, contact [MathWorks Technical Support](https://www.mathworks.com/support/contact_us.html).
 
 ## Changelog
+
+## v2026.10.0
+- **Added:** Internal changes to support new token formats.
 
 ### v2026.08.0
 - **Fixed:** Robustness against poor network conditions.
